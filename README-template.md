@@ -19,6 +19,9 @@ This is a personal project built by Amoye Odunayo Alice — a responsive, real-t
 - CSS3 (Flexbox)
 - Vanilla JavaScript (DOM manipulation)
 - Custom design & logic
+## 🔗 Live Demo
+
+[View Live Project on Vercel] https://interactive-card-bay.vercel.app
 
 ## 📦 Getting Started
 
